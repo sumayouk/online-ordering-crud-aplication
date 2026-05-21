@@ -1,0 +1,43 @@
+@page
+@model DeleteModel
+
+<h1>Delete dalab</h1>
+
+<form method="post">
+
+    <div class="card p-3">
+
+        <input type="hidden" asp-for="Dalab.Id" />
+
+        <input type="text"
+               class="form-control mb-3"
+               asp-for="Dalab.CustomerName"
+               readonly />
+
+        <input type="text"
+               class="form-control mb-3"
+               asp-for="Dalab.ProductName"
+               readonly />
+
+        <input type="number"
+               class="form-control mb-3"
+               asp-for="Dalab.Quantity"
+               readonly />
+
+        <input type="number"
+               class="form-control mb-3"
+               asp-for="Dalab.Price"
+               readonly />
+
+        <input type="date"
+               class="form-control mb-3"
+               asp-for="Dalab.OrderDate"
+               readonly />
+
+        <button type="submit" class="btn btn-danger w-100">
+            Delete
+        </button>
+
+    </div>
+
+</form>

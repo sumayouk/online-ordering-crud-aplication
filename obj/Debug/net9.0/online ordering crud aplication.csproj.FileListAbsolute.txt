@@ -1,0 +1,219 @@
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\appsettings.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.staticwebassets.runtime.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.staticwebassets.endpoints.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.exe
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.deps.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.runtimeconfig.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\online ordering crud aplication.pdb
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Humanizer.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.csproj.AssemblyReference.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.AssemblyInfoInputs.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.AssemblyInfo.cs
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.csproj.CoreCompileInputs.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.RazorAssemblyInfo.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.RazorAssemblyInfo.cs
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\scopedcss\bundle\online ordering crud aplication.styles.css
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\scopedcss\projectbundle\online ordering crud aplication.bundle.scp.css
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\tkd89g9kkl-b9sayid5wm.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\khbpr4q8bb-61n19gt1b8.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\drrns5fp3g-xtxxf3hu2r.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\4mlhxc1gro-bqjiyaj88i.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\8zjpd2k8a8-c2jlpeoesf.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\zxecxkfaqv-erw9l3u2r3.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\q9sy7na8lq-aexeepp0ev.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\enko8jvl8y-d7shbmvgxk.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\7lodu18uf6-ausgxo2sd3.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\6pe16iink2-k8d9w2qqmf.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\4epol73za4-cosvhxvwiu.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\ed8dms5rf7-ub07r2b239.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\zatc41sqzg-fvhpjtyr6v.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\hv9i7l2zcm-b7pk76d08c.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\u1pggtm6in-fsbi9cje9m.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\9cs218fmvx-rzd6atqjts.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\h2qmkaxpvf-ee0r1s7dh0.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\rswgin0ifl-dxx9fxp4il.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\ashafpzenr-jd9uben2k1.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\uxny0l3ws5-khv3u5hwcm.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\ee7pvhn9ug-r4e9w2rdcm.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\2922gd38zl-lcd1t2u6c8.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\ok4bekdggq-c2oey78nd0.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\ubp2pjlbr6-tdbxkamptv.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\fkrzqdnlr5-j5mq2jizvt.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\35dlcb7opv-06098lyss8.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\qdd61ekfzp-nvvlpmu67g.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\d8z9e9s0n7-s35ty4nyc5.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\6hv27n9von-pj5nd1wqec.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\n57iqb4qhl-46ein0sx1k.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\8trcx7mb9v-v0zj4ognzu.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\9ddpzhevup-37tfw0ft22.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\rkne2ph2rh-hrwsygsryq.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\nbh3ze53l3-pk9g2wxc8p.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\aww6rmlmed-ft3s53vfgj.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\s9224wftgs-6cfz1n2cew.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\bm1lm39hzu-6pdc2jztkx.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\8birtzhimu-493y06b0oq.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\71orxv44v0-iovd86k7lj.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\bwie9f5y89-vr1egmr9el.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\a4etigjdmm-kbrnm935zg.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\a5o8affmum-jj8uyg4cgr.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\0gfwha18f3-y7v9cxd14o.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\208i0vch4b-notf2xhcfb.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\9z87wya8qn-h1s4sie4z3.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\1qn9hobp0n-63fj8s7r0e.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\s0cbyvw7ud-0j3bgjxly4.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\2twgfjn60d-47otxtyo56.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\9amvjkrk76-4v8eqarkd7.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\xszy6bram1-356vix0kms.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\9wrrgk0sov-83jwlth58m.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\cddky9182s-mrlpezrjn3.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\g47d4p92n6-lzl9nlhx6b.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\c8gjw0m0ho-ag7o75518u.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\49gkmt1x1u-x0q3zqp4vz.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\c3grrey428-0i3buxo5is.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\5kz95ugcri-o1o13a6vjx.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\hgziy73nrw-ttgo8qnofa.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\a6o512ylzq-2z0ns9nrw6.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\110gca0lkm-muycvpuwrr.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\1gy9wx44pc-87fc7y1x7t.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\kruro2ruaw-mlv21k5csn.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\k5y06yxht3-wol35u4dun.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\compressed\svinz5eauz-wol35u4dun.gz
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online o.36044EAE.Up2Date
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\refint\online ordering crud aplication.dll
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.pdb
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\online ordering crud aplication.genruntimeconfig.cache
+C:\Users\m jaamac\Desktop\online ordering crud aplication\online ordering crud aplication\obj\Debug\net9.0\ref\online ordering crud aplication.dll
